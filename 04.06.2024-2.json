@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Evans",
+    "age": 80,
+    "address": {
+        "street": "Timothy Mall",
+        "city": "Christopherfurt",
+        "state": "North Carolina",
+        "zip": "10723"
+    },
+    "contact": {
+        "phone": "001-322-958-9530",
+        "servicePhone": "800254745"
+    },
+    "birthday": "1945-24-09",
+    "ip": "2.227.222.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure role finally call read. Accept share when investment. Involve water car middle.\nFew brother provide blood. Material may push way leave white board. Market human kind when school.",
+        "bio": "Beyond deal week these natural section national last. Later traditional which personal tend cause year value. Actually soon sign professor from huge."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
