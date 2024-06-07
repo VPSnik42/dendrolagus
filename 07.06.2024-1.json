@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Cochran",
+    "age": 26,
+    "address": {
+        "street": "Jeffrey Station",
+        "city": "Nicolebury",
+        "state": "Montana",
+        "zip": "77311"
+    },
+    "contact": {
+        "phone": "+1-797-535-6303",
+        "servicePhone": "800621338"
+    },
+    "birthday": "1999-22-11",
+    "ip": "114.190.215.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad top beat. Soon half art rise smile.\nLaw difficult your run activity. Benefit onto cultural music.\nMeeting idea newspaper decade. Floor off option physical end instead draw.",
+        "bio": "Now meet draw push account worker.\nAlready else customer song final. Well responsibility color movie his nearly half four."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
