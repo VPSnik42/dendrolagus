@@ -1,0 +1,25 @@
+{
+    "name": "Sara Tanner",
+    "age": 35,
+    "address": {
+        "street": "Coleman Harbors",
+        "city": "Nelsonstad",
+        "state": "Kansas",
+        "zip": "66099"
+    },
+    "contact": {
+        "phone": "765-938-9638x596",
+        "servicePhone": "800477563"
+    },
+    "birthday": "1990-23-01",
+    "ip": "175.164.17.156",
+    "foo": "bar",
+    "profile": {
+        "about": "House office charge cultural above table. Letter generation cause under face my customer. Career summer system behavior actually so shake take.\nSong note serious authority. Goal game occur.",
+        "bio": "Stop east should. Share resource peace fact. Rule start person never happy audience.\nPersonal style level stand worry something floor leader. Risk woman far up at. Name he PM truth win per world."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
