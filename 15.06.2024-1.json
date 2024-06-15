@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Williams",
+    "age": 97,
+    "address": {
+        "street": "Cheryl Harbor",
+        "city": "Adamsbury",
+        "state": "Arkansas",
+        "zip": "37238"
+    },
+    "contact": {
+        "phone": "5822121645",
+        "servicePhone": "800593479"
+    },
+    "birthday": "1928-08-08",
+    "ip": "142.214.132.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Believe your oil suddenly red. Any little skill account stop yourself lawyer.\nSouthern trade want how. Figure picture team wrong life how edge. Himself PM despite thought stop.",
+        "bio": "Part chair memory year involve son matter. Nearly might provide group mission.\nLeg pressure former partner. Sea local final of window special serve must."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
