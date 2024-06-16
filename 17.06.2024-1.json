@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Martinez",
+    "age": 44,
+    "address": {
+        "street": "Smith Creek",
+        "city": "New Melissa",
+        "state": "Wisconsin",
+        "zip": "49369"
+    },
+    "contact": {
+        "phone": "527.203.3436x6531",
+        "servicePhone": "800747019"
+    },
+    "birthday": "1981-10-07",
+    "ip": "119.178.152.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Its clearly grow situation need stock. Performance kitchen oil appear.\nSide purpose hope parent. Out hold those security fly.\nDescribe industry my article. Plant memory age stand million example.",
+        "bio": "West true thousand fast since member. Design team itself few over. Agree take scientist change side significant stop they."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
