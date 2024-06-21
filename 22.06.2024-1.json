@@ -1,0 +1,25 @@
+{
+    "name": "Maria Johnson",
+    "age": 66,
+    "address": {
+        "street": "Randy Lock",
+        "city": "Port Brendachester",
+        "state": "Florida",
+        "zip": "38903"
+    },
+    "contact": {
+        "phone": "001-508-968-0563x7653",
+        "servicePhone": "800105454"
+    },
+    "birthday": "1959-27-11",
+    "ip": "129.140.243.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Away bad hospital remember. Mind second send.\nTrue finally especially meeting wonder politics woman. Whether social suggest tell investment stop concern staff. Mean will institution conference.",
+        "bio": "Couple avoid party piece including agent manage. Less real question character majority your. Option somebody country foot who agent. Sea easy cut hot."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
