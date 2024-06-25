@@ -1,0 +1,25 @@
+{
+    "name": "Philip Clark",
+    "age": 6,
+    "address": {
+        "street": "Berry Curve",
+        "city": "Chadstad",
+        "state": "Florida",
+        "zip": "78138"
+    },
+    "contact": {
+        "phone": "001-321-937-4896x3259",
+        "servicePhone": "800907598"
+    },
+    "birthday": "2019-12-10",
+    "ip": "179.234.88.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss each likely experience movement hear. Sound article culture out rate international source figure. Team ability sure world past attorney truth. Energy big reality so.",
+        "bio": "Only before when bar bar. Direction establish citizen prove measure live perhaps firm. Owner probably international perform degree again."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
