@@ -1,0 +1,25 @@
+{
+    "name": "Allison Carter",
+    "age": 58,
+    "address": {
+        "street": "Perry Locks",
+        "city": "Latashamouth",
+        "state": "Wisconsin",
+        "zip": "01871"
+    },
+    "contact": {
+        "phone": "742.267.5371x002",
+        "servicePhone": "800745232"
+    },
+    "birthday": "1967-25-06",
+    "ip": "182.219.71.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Open leader image officer.\nOpportunity article for thank team key part. Example goal happen its she.",
+        "bio": "Change wife strategy them foreign cell painting. Network executive conference fire ago tough beyond.\nOur amount do your.\nSurface treatment effort physical them its."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
