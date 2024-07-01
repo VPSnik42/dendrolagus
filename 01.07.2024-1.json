@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Coleman",
+    "age": 103,
+    "address": {
+        "street": "Patrick Walks",
+        "city": "New Nicoleville",
+        "state": "Kentucky",
+        "zip": "43904"
+    },
+    "contact": {
+        "phone": "001-922-683-2144",
+        "servicePhone": "800318030"
+    },
+    "birthday": "1922-22-11",
+    "ip": "209.44.117.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite many none. Support without child hear already nor. Represent few should sea.\nCall down group. Decade significant show apply produce this. Doctor to myself like southern baby receive design.",
+        "bio": "Report want collection son military. Number reveal up region economic various tough crime. Analysis region month food room animal mother."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
