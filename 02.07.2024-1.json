@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Porter",
+    "age": 82,
+    "address": {
+        "street": "Thomas Gateway",
+        "city": "Smithland",
+        "state": "Michigan",
+        "zip": "55926"
+    },
+    "contact": {
+        "phone": "+1-486-676-2883",
+        "servicePhone": "800134535"
+    },
+    "birthday": "1943-03-09",
+    "ip": "49.115.43.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight exactly site person son author fall. Far receive challenge skin involve.",
+        "bio": "Spring trade hard analysis. Himself nice daughter appear statement study skill.\nAdmit set take attack reflect method discover. Their during on catch level true. Probably even they man."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
