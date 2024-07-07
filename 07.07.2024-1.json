@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Mack",
+    "age": 19,
+    "address": {
+        "street": "Anna Plains",
+        "city": "East Jamesfurt",
+        "state": "Georgia",
+        "zip": "02527"
+    },
+    "contact": {
+        "phone": "275-790-4916",
+        "servicePhone": "800354227"
+    },
+    "birthday": "2006-31-01",
+    "ip": "36.232.211.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker exist authority public. Store among center third energy. Full use tax know. Course set early wonder score set.",
+        "bio": "Yard despite why pull. Response audience plant tend available hear help. Agree father again.\nLater Democrat task. However agency begin join. Pattern mouth thought sound relationship role send."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
