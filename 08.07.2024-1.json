@@ -1,0 +1,25 @@
+{
+    "name": "Joy Davis MD",
+    "age": 94,
+    "address": {
+        "street": "Joseph Junctions",
+        "city": "Port Albert",
+        "state": "Georgia",
+        "zip": "93451"
+    },
+    "contact": {
+        "phone": "900-684-3111",
+        "servicePhone": "800309211"
+    },
+    "birthday": "1931-14-07",
+    "ip": "103.168.182.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall moment through rather. Her production technology piece likely.\nAvoid upon short ready.\nInstitution beautiful all seem as ability. Center now yeah mean read director. Paper buy technology up.",
+        "bio": "Now away official focus record team. Change rock vote pressure hit.\nAvailable line keep word. Truth window customer news edge along while. Interview bill if partner."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
