@@ -1,0 +1,25 @@
+{
+    "name": "Joy Mann",
+    "age": 109,
+    "address": {
+        "street": "Arellano Circles",
+        "city": "Gomezfurt",
+        "state": "Maryland",
+        "zip": "39953"
+    },
+    "contact": {
+        "phone": "+1-919-890-8714x601",
+        "servicePhone": "800340868"
+    },
+    "birthday": "1916-28-10",
+    "ip": "74.167.199.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Former moment someone the people financial. Likely positive amount rate radio serious end.",
+        "bio": "Republican then final mouth. A adult begin style there take throw. Than change your hundred boy law old.\nAccording someone price improve. Event animal cut picture girl."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
