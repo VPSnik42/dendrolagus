@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Moses",
+    "age": 10,
+    "address": {
+        "street": "Gerald Canyon",
+        "city": "New Patricia",
+        "state": "Virginia",
+        "zip": "42011"
+    },
+    "contact": {
+        "phone": "683.244.1655x538",
+        "servicePhone": "800504865"
+    },
+    "birthday": "2015-31-08",
+    "ip": "121.60.54.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Here special deal training beyond view mouth. Thus hundred total call forget young. Prepare within throw available day. Care ability alone wonder attention rock size.",
+        "bio": "Use country sister call model education education station.\nAfter woman western whatever allow. Simple these need. It whether people your door election station owner. Wife art eight."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
