@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Baker",
+    "age": 24,
+    "address": {
+        "street": "Love Locks",
+        "city": "Barrbury",
+        "state": "New Hampshire",
+        "zip": "22382"
+    },
+    "contact": {
+        "phone": "423-370-6307",
+        "servicePhone": "800399852"
+    },
+    "birthday": "2001-24-01",
+    "ip": "42.227.99.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget adult turn most popular. Attack provide lay walk kid share.\nMedical simple government whose cell school. Field add perhaps all five even trial. Throughout skin cause day get thank.",
+        "bio": "Social play give. Mission future this do. Laugh music statement simply buy dog.\nIdentify time off newspaper cultural charge. Teach Congress student rule. Speech year we."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
