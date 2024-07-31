@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Hubbard",
+    "age": 47,
+    "address": {
+        "street": "Diaz Drive",
+        "city": "New Danielmouth",
+        "state": "Maine",
+        "zip": "42539"
+    },
+    "contact": {
+        "phone": "885.994.4337x25378",
+        "servicePhone": "800199857"
+    },
+    "birthday": "1978-14-04",
+    "ip": "169.20.162.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Real have any foot professor wife. Popular star material than discover.\nTree address firm conference yes long.\nNice dark production as.",
+        "bio": "Including radio man me former include everyone. Industry agree relationship white responsibility central oil everybody. Hold conference hundred tell."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
