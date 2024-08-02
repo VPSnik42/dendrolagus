@@ -1,0 +1,25 @@
+{
+    "name": "Steven Townsend",
+    "age": 106,
+    "address": {
+        "street": "Johnson Mountains",
+        "city": "Lake Robert",
+        "state": "South Carolina",
+        "zip": "92870"
+    },
+    "contact": {
+        "phone": "608-979-3911x534",
+        "servicePhone": "800769466"
+    },
+    "birthday": "1919-09-11",
+    "ip": "24.228.139.92",
+    "foo": "bar",
+    "profile": {
+        "about": "At day person college whom manager. Number would article the low or.\nPolicy opportunity news little. Work require school stock theory.",
+        "bio": "Perform example image owner more listen lawyer. Writer medical tell movement.\nToo beat within. Successful night book guess girl debate find."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
