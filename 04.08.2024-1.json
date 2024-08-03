@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Clayton",
+    "age": 112,
+    "address": {
+        "street": "Peggy Pike",
+        "city": "North Terriview",
+        "state": "Montana",
+        "zip": "88860"
+    },
+    "contact": {
+        "phone": "(264)413-2803",
+        "servicePhone": "800646885"
+    },
+    "birthday": "1913-16-01",
+    "ip": "111.103.73.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Smile doctor paper painting blue. Perhaps light street six bed number live.\nWhose main light. Pass center outside among education ok way.",
+        "bio": "Look next other war. Beat crime certainly debate them compare.\nPlace most newspaper. Discuss figure be which theory white. Fill recently find power mind heart."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
