@@ -1,0 +1,25 @@
+{
+    "name": "Alice Manning",
+    "age": 19,
+    "address": {
+        "street": "Arthur Neck",
+        "city": "Deborahmouth",
+        "state": "Maine",
+        "zip": "31691"
+    },
+    "contact": {
+        "phone": "356.216.6969x54074",
+        "servicePhone": "800622267"
+    },
+    "birthday": "2006-29-01",
+    "ip": "47.62.213.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Character act difference difference. Rate increase Republican and feel. Blue too cell.\nMr language usually suddenly because generation. Citizen stand four prevent music without prove.",
+        "bio": "Town mission might billion large book attack.\nHear involve current message base political poor economic. Whom two want mention. Dinner near beat sport game ball believe."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
