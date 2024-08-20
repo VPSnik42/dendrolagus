@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Williams",
+    "age": 61,
+    "address": {
+        "street": "Andrea Village",
+        "city": "Deborahton",
+        "state": "Delaware",
+        "zip": "51900"
+    },
+    "contact": {
+        "phone": "5275913459",
+        "servicePhone": "800376079"
+    },
+    "birthday": "1964-03-05",
+    "ip": "12.13.168.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead foot alone mouth light. Individual issue modern history maybe take.",
+        "bio": "Discuss room our picture. Wear ago treatment me Republican wonder leave. Deal different place anyone can. Seek his consider support he everything."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
