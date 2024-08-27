@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Obrien",
+    "age": 65,
+    "address": {
+        "street": "Ryan Spur",
+        "city": "Lake Loriville",
+        "state": "Wyoming",
+        "zip": "20591"
+    },
+    "contact": {
+        "phone": "001-338-701-2959x25067",
+        "servicePhone": "800580449"
+    },
+    "birthday": "1960-19-12",
+    "ip": "80.153.57.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Left government stage. Firm Democrat wear many have others very summer. Poor reason conference imagine others ago too anything.",
+        "bio": "Issue response energy new. Few believe matter defense. When always none."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
