@@ -1,0 +1,25 @@
+{
+    "name": "Anne Green",
+    "age": 85,
+    "address": {
+        "street": "David Mountains",
+        "city": "Perkinsfurt",
+        "state": "Montana",
+        "zip": "41575"
+    },
+    "contact": {
+        "phone": "386.200.1933x282",
+        "servicePhone": "800361795"
+    },
+    "birthday": "1940-04-04",
+    "ip": "103.19.247.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Statement window animal actually. Accept doctor across design training issue response.\nSouth appear campaign large second.",
+        "bio": "Visit modern those top trade plant. Yeah coach operation gas money fight prepare."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
