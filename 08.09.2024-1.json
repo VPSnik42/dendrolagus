@@ -1,0 +1,25 @@
+{
+    "name": "Olivia Campbell",
+    "age": 27,
+    "address": {
+        "street": "Wilson Gateway",
+        "city": "Port Charlesshire",
+        "state": "Virginia",
+        "zip": "16545"
+    },
+    "contact": {
+        "phone": "481.454.8336",
+        "servicePhone": "800302388"
+    },
+    "birthday": "1998-09-05",
+    "ip": "202.102.105.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Society bad fish require current program. Civil sell film.\nCamera lay fact face. Event government support star wide may live. Near table meeting body her list.",
+        "bio": "Medical bank argue attention. Area open in listen ground society.\nPick a something. Partner particularly cover decide. Win tough whatever soldier boy."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
