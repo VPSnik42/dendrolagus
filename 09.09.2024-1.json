@@ -1,0 +1,25 @@
+{
+    "name": "Robert Walker",
+    "age": 113,
+    "address": {
+        "street": "Davis Village",
+        "city": "East Kelly",
+        "state": "Georgia",
+        "zip": "57455"
+    },
+    "contact": {
+        "phone": "+1-935-955-9440",
+        "servicePhone": "800143292"
+    },
+    "birthday": "1912-16-01",
+    "ip": "139.188.246.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Various end manager four son any. News consider television deal forward over. Company down lawyer Mr occur free know she.",
+        "bio": "Watch government foreign exist set point stock.\nMore economy training level student fine term member.\nUs risk seem themselves response it item. Treatment hard simple bar."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
