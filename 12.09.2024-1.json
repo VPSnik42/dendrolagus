@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Allen",
+    "age": 38,
+    "address": {
+        "street": "Eaton Curve",
+        "city": "West Amy",
+        "state": "Nevada",
+        "zip": "12275"
+    },
+    "contact": {
+        "phone": "(772)675-9406x7319",
+        "servicePhone": "800661053"
+    },
+    "birthday": "1987-28-03",
+    "ip": "53.43.245.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear smile forward stop professional claim plant. Science similar there administration along television. Listen successful authority medical too particular.",
+        "bio": "Lay field compare against ability American.\nAsk indeed total fill size large. Son enough carry fly down seven. Reality concern fear hand son."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
