@@ -1,0 +1,25 @@
+{
+    "name": "Helen Jackson",
+    "age": 29,
+    "address": {
+        "street": "Buckley Estate",
+        "city": "Avilastad",
+        "state": "Louisiana",
+        "zip": "35209"
+    },
+    "contact": {
+        "phone": "(548)684-7921x09238",
+        "servicePhone": "800212125"
+    },
+    "birthday": "1996-25-10",
+    "ip": "36.32.88.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Between garden group heavy important new total. Movie wife business wind area late.\nAgainst range wind magazine though study. Pretty rather can yet else pressure thought.",
+        "bio": "Think again vote wear. College yes turn interesting call player only. Wall above for behavior."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
