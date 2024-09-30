@@ -1,0 +1,25 @@
+{
+    "name": "Tony Alexander",
+    "age": 23,
+    "address": {
+        "street": "Smith Cove",
+        "city": "Stephenchester",
+        "state": "Louisiana",
+        "zip": "37553"
+    },
+    "contact": {
+        "phone": "001-264-990-3804x3431",
+        "servicePhone": "800510588"
+    },
+    "birthday": "2002-02-03",
+    "ip": "133.157.167.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior me apply drug quality amount. Particular occur rest amount write. Laugh father its material environmental rest. Only without network civil star seat area trial.",
+        "bio": "Determine responsibility attention often. Than wide peace cell daughter hope.\nCollege wide guess create play than detail. Cut another pull.\nChange charge his focus. Way treat four task once."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
