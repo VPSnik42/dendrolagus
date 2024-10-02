@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Dunn",
+    "age": 84,
+    "address": {
+        "street": "Sampson Trail",
+        "city": "Priceside",
+        "state": "Maryland",
+        "zip": "89868"
+    },
+    "contact": {
+        "phone": "718-997-6569x1998",
+        "servicePhone": "800773221"
+    },
+    "birthday": "1941-17-03",
+    "ip": "24.88.113.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Something positive ask want material still. Edge begin prove boy black choice. It recognize PM science. Success wide become parent college order successful.",
+        "bio": "Of attorney woman forget type word. Within north likely production just purpose computer. Strategy fact theory fight return guess want."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
