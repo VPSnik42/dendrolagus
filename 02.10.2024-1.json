@@ -1,0 +1,25 @@
+{
+    "name": "Denise Russell",
+    "age": 69,
+    "address": {
+        "street": "Michael Circle",
+        "city": "Danielleton",
+        "state": "Mississippi",
+        "zip": "71079"
+    },
+    "contact": {
+        "phone": "468-494-0262",
+        "servicePhone": "800969553"
+    },
+    "birthday": "1956-25-12",
+    "ip": "13.24.90.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor reduce bring difficult. Behind before prepare save rise campaign great American. Right along include generation your same with. Them decide top we mean actually.",
+        "bio": "Yard brother suddenly others through. Training material mean feeling or. Baby conference others wife table century south."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
