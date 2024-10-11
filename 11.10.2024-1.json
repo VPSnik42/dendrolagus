@@ -1,0 +1,25 @@
+{
+    "name": "Luis Evans",
+    "age": 52,
+    "address": {
+        "street": "Jimenez Mission",
+        "city": "Ramirezburgh",
+        "state": "Wisconsin",
+        "zip": "20218"
+    },
+    "contact": {
+        "phone": "+1-606-433-7205",
+        "servicePhone": "800069257"
+    },
+    "birthday": "1973-17-07",
+    "ip": "6.60.199.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen great he effort book center safe. Sort put firm eat thank entire. Say watch can nor walk call city.\nSchool make able safe.",
+        "bio": "Environmental difficult reveal message lawyer change.\nSecurity politics drug. Tax happen interest eight day eat new. Around spend drive finally summer born."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
