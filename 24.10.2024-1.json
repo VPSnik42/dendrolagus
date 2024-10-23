@@ -1,0 +1,25 @@
+{
+    "name": "John Roy",
+    "age": 53,
+    "address": {
+        "street": "Tony Spurs",
+        "city": "South Dakota",
+        "state": "Idaho",
+        "zip": "02623"
+    },
+    "contact": {
+        "phone": "+1-863-223-4275x1529",
+        "servicePhone": "800227838"
+    },
+    "birthday": "1972-01-04",
+    "ip": "2.232.126.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall crime operation because fund election cup least. Hospital human new find data until of. Strategy beyond west hundred arrive.",
+        "bio": "Admit pay see return crime relate plan. Result between human protect relationship area response.\nMarket soon owner hand money. Artist strong couple yes camera."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
