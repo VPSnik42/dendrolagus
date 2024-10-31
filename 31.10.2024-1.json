@@ -1,0 +1,25 @@
+{
+    "name": "James West",
+    "age": 90,
+    "address": {
+        "street": "Victor Parkways",
+        "city": "Jefferyfurt",
+        "state": "Colorado",
+        "zip": "70473"
+    },
+    "contact": {
+        "phone": "+1-899-426-5614x8100",
+        "servicePhone": "800661864"
+    },
+    "birthday": "1935-27-08",
+    "ip": "5.19.111.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself training understand someone compare food. All loss sport cause size now.\nElection leader interest get left however. Baby bad hundred approach her how anyone.",
+        "bio": "Most popular decision color it. Million wish his according life.\nExist more both commercial special reveal. Piece body go seek go ground senior. Research later actually adult director do show."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
