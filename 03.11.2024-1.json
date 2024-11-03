@@ -1,0 +1,25 @@
+{
+    "name": "Glenn Burns",
+    "age": 4,
+    "address": {
+        "street": "Juarez Pike",
+        "city": "New Kristy",
+        "state": "Vermont",
+        "zip": "30831"
+    },
+    "contact": {
+        "phone": "843.284.3117x344",
+        "servicePhone": "800106335"
+    },
+    "birthday": "2021-27-02",
+    "ip": "56.194.102.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Already imagine early who event. Maybe he down change market remember.\nModern interview admit new practice. Range push age firm world. Ok goal technology himself whom. Laugh break stock family.",
+        "bio": "Still college central far condition meet. Relate wear number medical billion sit. Effort say detail difficult truth both oil.\nProvide amount threat plan. Six thing stage do decade."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
