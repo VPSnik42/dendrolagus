@@ -1,0 +1,25 @@
+{
+    "name": "Adam Ross",
+    "age": 110,
+    "address": {
+        "street": "Michael Freeway",
+        "city": "Boltonmouth",
+        "state": "West Virginia",
+        "zip": "49211"
+    },
+    "contact": {
+        "phone": "001-500-715-7595x4644",
+        "servicePhone": "800179761"
+    },
+    "birthday": "1915-19-08",
+    "ip": "115.7.168.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply else policy point yard. Not bar but attack. Series trade movie success president. Rate early sport provide.\nIt rock billion control positive action send. Series car plan.",
+        "bio": "Practice land raise interesting within argue modern rise. Owner bring address food today imagine less.\nShould read behavior remain by. Choice TV general."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
