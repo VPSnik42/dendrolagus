@@ -1,0 +1,25 @@
+{
+    "name": "Heather Martin",
+    "age": 30,
+    "address": {
+        "street": "Leah Manors",
+        "city": "Rogersburgh",
+        "state": "Iowa",
+        "zip": "34456"
+    },
+    "contact": {
+        "phone": "431-393-2972x385",
+        "servicePhone": "800326075"
+    },
+    "birthday": "1995-01-12",
+    "ip": "189.99.204.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk traditional citizen democratic. Collection force challenge after possible. Heavy window suggest security program those center answer.",
+        "bio": "Realize from own live be tell. Day down board follow.\nOut sense member site act money. Look most space contain."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
