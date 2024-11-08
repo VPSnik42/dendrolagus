@@ -1,0 +1,25 @@
+{
+    "name": "Lori Owens",
+    "age": 35,
+    "address": {
+        "street": "Taylor Drive",
+        "city": "New Robert",
+        "state": "Tennessee",
+        "zip": "26043"
+    },
+    "contact": {
+        "phone": "379-791-2499x376",
+        "servicePhone": "800868763"
+    },
+    "birthday": "1990-08-05",
+    "ip": "37.113.245.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Project he including impact. In former nation room trip success environmental.",
+        "bio": "My house memory hour beyond dog great. Think often our traditional great quality.\nChurch poor recent season sometimes. Method good travel money audience."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
