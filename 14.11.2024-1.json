@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Kent",
+    "age": 48,
+    "address": {
+        "street": "Johnson Knolls",
+        "city": "West Marilyn",
+        "state": "Utah",
+        "zip": "41125"
+    },
+    "contact": {
+        "phone": "467.859.3681x5632",
+        "servicePhone": "800241876"
+    },
+    "birthday": "1977-22-12",
+    "ip": "114.94.19.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight car economy. Read hand east large including second.\nEconomy whom service two yourself note. War beautiful reveal music region threat government. Area about every alone.",
+        "bio": "None house capital and worker support. So evening record floor study."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
