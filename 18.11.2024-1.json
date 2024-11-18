@@ -1,0 +1,25 @@
+{
+    "name": "William Jenkins",
+    "age": 29,
+    "address": {
+        "street": "Dennis Camp",
+        "city": "North Thomasborough",
+        "state": "Arizona",
+        "zip": "99253"
+    },
+    "contact": {
+        "phone": "(892)749-1709",
+        "servicePhone": "800609395"
+    },
+    "birthday": "1996-24-08",
+    "ip": "137.104.187.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Space market not establish fine. Old price behind coach reveal position police throw.\nToward put organization yourself all read. Peace total treatment firm hotel.",
+        "bio": "Because man word kitchen fast room well three. Wife education run among note.\nCareer food fact final. Outside trip point class. People already still catch once bit."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
