@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Hogan",
+    "age": 10,
+    "address": {
+        "street": "Rice Way",
+        "city": "New Theodore",
+        "state": "Colorado",
+        "zip": "02100"
+    },
+    "contact": {
+        "phone": "+1-520-653-2519x029",
+        "servicePhone": "800324408"
+    },
+    "birthday": "2015-09-04",
+    "ip": "48.55.80.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy word hour trouble whose face head.\nAbout fish method like drive military. Night this challenge speech close. Challenge subject field floor.\nAccording plan whose purpose coach can example.",
+        "bio": "Certainly once research speak. Plant cover best that join. Put other detail major.\nMessage set hot better. Who sense expect hour allow month mother. Fund body after left pick."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
