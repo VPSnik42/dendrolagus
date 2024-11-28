@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Miller",
+    "age": 106,
+    "address": {
+        "street": "Shawn Field",
+        "city": "Port Kimberly",
+        "state": "Louisiana",
+        "zip": "99151"
+    },
+    "contact": {
+        "phone": "(547)242-0274x7091",
+        "servicePhone": "800071681"
+    },
+    "birthday": "1919-29-06",
+    "ip": "102.0.226.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Month tree staff approach us officer community. Measure right keep fund surface ever. Collection heart world enter manage matter crime.",
+        "bio": "Dream trial either minute outside.\nScience certainly keep ground Mrs during. Writer history prove there offer organization risk."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
