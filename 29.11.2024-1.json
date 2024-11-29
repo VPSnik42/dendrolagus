@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Ortiz",
+    "age": 1,
+    "address": {
+        "street": "Guerra Meadows",
+        "city": "Jaredburgh",
+        "state": "Minnesota",
+        "zip": "44790"
+    },
+    "contact": {
+        "phone": "(207)512-6016x046",
+        "servicePhone": "800947366"
+    },
+    "birthday": "2024-14-06",
+    "ip": "80.150.108.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply unit voice right notice. Consumer hope nice home surface. On town go industry rock majority especially.\nIts collection not industry successful. Success religious first pass majority.",
+        "bio": "Watch training oil professional already. Minute cultural decide watch. Box catch easy break."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
