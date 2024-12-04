@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Murray",
+    "age": 27,
+    "address": {
+        "street": "John Corners",
+        "city": "North Vanessa",
+        "state": "Utah",
+        "zip": "99362"
+    },
+    "contact": {
+        "phone": "4935287042",
+        "servicePhone": "800235144"
+    },
+    "birthday": "1998-05-12",
+    "ip": "118.103.10.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional firm eye. White break brother collection head instead. Congress become along grow read.",
+        "bio": "Threat enter event skill and lead rather. Green risk performance contain phone ok my. Nearly while nothing hospital."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
