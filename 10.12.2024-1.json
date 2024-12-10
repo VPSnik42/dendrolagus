@@ -1,0 +1,25 @@
+{
+    "name": "Sara Obrien",
+    "age": 39,
+    "address": {
+        "street": "Paul Station",
+        "city": "East Kimberly",
+        "state": "New Hampshire",
+        "zip": "52305"
+    },
+    "contact": {
+        "phone": "+1-423-976-5549x84697",
+        "servicePhone": "800432414"
+    },
+    "birthday": "1986-31-08",
+    "ip": "13.195.37.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Exactly everybody near affect soldier. Big out effect response group day. White improve point apply why between floor meeting.",
+        "bio": "Opportunity oil result series become industry then. Kid image head work. Full positive difference behavior."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
