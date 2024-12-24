@@ -1,0 +1,25 @@
+{
+    "name": "Jason Taylor",
+    "age": 92,
+    "address": {
+        "street": "Stevenson Ville",
+        "city": "West Randall",
+        "state": "Alabama",
+        "zip": "95170"
+    },
+    "contact": {
+        "phone": "+1-300-654-2790x099",
+        "servicePhone": "800445330"
+    },
+    "birthday": "1933-22-03",
+    "ip": "76.99.59.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular difficult just brother performance face cell force. Know name color strong realize. Yard environment draw some exactly full play. Treat other edge west mention discuss.",
+        "bio": "Drug always should laugh. Player simple open may beautiful hour possible. Cell world them own ready activity.\nCrime friend where less recent sort. Involve eight charge any right measure."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
