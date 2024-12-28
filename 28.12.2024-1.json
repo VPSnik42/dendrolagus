@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Johnson",
+    "age": 94,
+    "address": {
+        "street": "Peter Plaza",
+        "city": "Cuevasfort",
+        "state": "Illinois",
+        "zip": "25471"
+    },
+    "contact": {
+        "phone": "001-830-392-3643x3815",
+        "servicePhone": "800495215"
+    },
+    "birthday": "1931-22-11",
+    "ip": "17.52.115.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry sign green catch risk data. Seek imagine early cup.\nWho on rather away international. Professor every capital leader brother.",
+        "bio": "Throughout right under. History national training think knowledge fact. Pressure international receive white former sort.\nRecently clear establish build window. Pass tax under to side."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
