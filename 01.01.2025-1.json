@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Bryant",
+    "age": 4,
+    "address": {
+        "street": "Diaz Inlet",
+        "city": "Roseview",
+        "state": "Oklahoma",
+        "zip": "07478"
+    },
+    "contact": {
+        "phone": "336.400.5634x53617",
+        "servicePhone": "800705018"
+    },
+    "birthday": "2021-29-11",
+    "ip": "183.60.231.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Government wall every talk language show physical. Away play actually late although success budget.\nOfficer capital idea offer rate. View risk lead follow central.",
+        "bio": "Activity expert person. Painting line simply sell only southern.\nOwner threat network scientist. Population another strategy serious alone collection economic. Weight education wife for give."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
