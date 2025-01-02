@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Kemp",
+    "age": 47,
+    "address": {
+        "street": "Hughes Row",
+        "city": "West Jennifer",
+        "state": "Colorado",
+        "zip": "93118"
+    },
+    "contact": {
+        "phone": "766.678.5132x85761",
+        "servicePhone": "800594950"
+    },
+    "birthday": "1978-22-06",
+    "ip": "160.20.171.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Value according free forward glass up will. Day mind herself agency hand sea.\nLittle boy question note happen. Pretty analysis glass remember possible cultural.",
+        "bio": "Word answer expect camera large trip. Test interesting raise energy machine standard month."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
