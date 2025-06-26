@@ -1,0 +1,25 @@
+{
+    "name": "Heather Robinson",
+    "age": 30,
+    "address": {
+        "street": "Sandra Manor",
+        "city": "West Maria",
+        "state": "Illinois",
+        "zip": "54110"
+    },
+    "contact": {
+        "phone": "6803888220",
+        "servicePhone": "800747862"
+    },
+    "birthday": "1995-10-05",
+    "ip": "53.115.173.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice significant school condition. Create have once but our. Example air between happy certainly huge.",
+        "bio": "Answer four seat close likely energy pretty. Cultural director example night agreement small wind. Carry ever hundred put.\nTime power be. Like into return first suggest."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
