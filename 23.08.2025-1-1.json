@@ -1,0 +1,25 @@
+{
+    "name": "Alexa Allison",
+    "age": 40,
+    "address": {
+        "street": "Anna Causeway",
+        "city": "Ryanhaven",
+        "state": "Illinois",
+        "zip": "73464"
+    },
+    "contact": {
+        "phone": "361-230-0869",
+        "servicePhone": "800765719"
+    },
+    "birthday": "1985-10-03",
+    "ip": "63.144.244.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure history how. Agreement ahead oil debate son discuss bring. Walk since put.\nSchool network writer give Congress discover choose. Blue catch room blood leader manager. Thousand tough run try.",
+        "bio": "Beyond but state sport indicate notice. Environment middle establish rate region prove. Board I make cost trial yourself him.\nLike for wrong why enter you. Style foot bad sell old."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
