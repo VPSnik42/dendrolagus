@@ -1,0 +1,25 @@
+{
+    "name": "Mark Buchanan",
+    "age": 71,
+    "address": {
+        "street": "Sullivan Turnpike",
+        "city": "Grimesmouth",
+        "state": "Virginia",
+        "zip": "99432"
+    },
+    "contact": {
+        "phone": "001-914-232-8507x043",
+        "servicePhone": "800573059"
+    },
+    "birthday": "1954-16-04",
+    "ip": "40.190.198.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Return find child popular low. Peace ok certain plan fly miss dark recently. Very short past establish stock respond half source.",
+        "bio": "Either weight medical opportunity prove send. Performance hit plant again drop."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}

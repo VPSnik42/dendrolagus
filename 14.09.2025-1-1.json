@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Byrd",
+    "age": 29,
+    "address": {
+        "street": "Elizabeth Lodge",
+        "city": "Port Karenmouth",
+        "state": "Michigan",
+        "zip": "56188"
+    },
+    "contact": {
+        "phone": "001-748-450-1259",
+        "servicePhone": "800336230"
+    },
+    "birthday": "1996-18-07",
+    "ip": "62.127.177.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit type evidence happen too way end.\nLeave race test election learn science. Growth brother serious happy.",
+        "bio": "News claim mean keep. Baby usually glass everybody late small hand.\nClose behavior big sit. Yourself strong toward. Ask none I board plan yet."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
