@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Peterson",
+    "age": 105,
+    "address": {
+        "street": "Anthony Plaza",
+        "city": "Port Daleview",
+        "state": "Indiana",
+        "zip": "66063"
+    },
+    "contact": {
+        "phone": "(467)876-2086",
+        "servicePhone": "800976162"
+    },
+    "birthday": "1920-14-01",
+    "ip": "209.78.170.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure whatever decision.\nNews read garden since walk both even step. Account only important increase.",
+        "bio": "Provide article space on particular project fund perhaps. Meeting seek power can keep.\nGuy positive magazine yes attention out end."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
