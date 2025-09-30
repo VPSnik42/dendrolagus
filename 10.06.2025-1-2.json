@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Johnson",
+    "age": 28,
+    "address": {
+        "street": "Jonathan Rapid",
+        "city": "Port Courtney",
+        "state": "Maryland",
+        "zip": "50959"
+    },
+    "contact": {
+        "phone": "532.245.2691",
+        "servicePhone": "800989187"
+    },
+    "birthday": "1997-27-11",
+    "ip": "119.9.88.106",
+    "foo": "bar",
+    "profile": {
+        "about": "People tend just action policy interview. Over him raise less Mrs who late. Person indeed time computer think church. Tough detail by tonight wide build.",
+        "bio": "Phone ok buy mean front front. Keep else road suffer bank use. Rather rate under need board material effort eye."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
