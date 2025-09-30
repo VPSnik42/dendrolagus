@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Mitchell",
+    "age": 102,
+    "address": {
+        "street": "Julie Crossroad",
+        "city": "Garnerton",
+        "state": "Alaska",
+        "zip": "89806"
+    },
+    "contact": {
+        "phone": "(940)771-3383",
+        "servicePhone": "800250422"
+    },
+    "birthday": "1923-04-02",
+    "ip": "66.175.57.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Final painting fish forget chair happen side. Music watch against down trial improve firm. Get fear citizen which movie.",
+        "bio": "Green great animal them. Have official property.\nPower these they central end. Scientist remember stand parent store training. Significant couple manager bad throughout."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
