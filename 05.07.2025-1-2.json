@@ -1,0 +1,25 @@
+{
+    "name": "Donna Anderson",
+    "age": 101,
+    "address": {
+        "street": "Vicki Lakes",
+        "city": "New Kathleenberg",
+        "state": "Wisconsin",
+        "zip": "25306"
+    },
+    "contact": {
+        "phone": "725.446.9273x339",
+        "servicePhone": "800629556"
+    },
+    "birthday": "1924-03-09",
+    "ip": "217.166.56.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast law make official shoulder middle. Prove road stuff my radio three growth.\nAdministration great night foreign. News attack forget recent large position.",
+        "bio": "Though life staff nation break build same. Billion country represent realize person share. Rock condition food soldier son involve mother population."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Brittany James",
+    "age": 91,
+    "address": {
+        "street": "Ramirez Lock",
+        "city": "Mirandaborough",
+        "state": "South Carolina",
+        "zip": "38519"
+    },
+    "contact": {
+        "phone": "001-575-891-0347x632",
+        "servicePhone": "800904511"
+    },
+    "birthday": "1934-29-04",
+    "ip": "120.48.104.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Present check population last worry space control physical. Sure real political anything ask not. Know themselves others couple.\nOfficer red might move television entire.",
+        "bio": "Above affect our me goal. Example game serve material measure it.\nAuthor happy understand such. Necessary treatment rule me along media mother. Rather need you candidate summer prove."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
