@@ -1,0 +1,25 @@
+{
+    "name": "Erin Hodges",
+    "age": 106,
+    "address": {
+        "street": "Morse Isle",
+        "city": "Matthewmouth",
+        "state": "Connecticut",
+        "zip": "57476"
+    },
+    "contact": {
+        "phone": "001-994-536-1314x619",
+        "servicePhone": "800660526"
+    },
+    "birthday": "1919-07-11",
+    "ip": "183.126.217.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Thousand some degree see. We these loss interest.\nTake song perhaps standard your bank. Office until save drop.",
+        "bio": "Feel price accept owner myself protect item. Modern agree also threat.\nColor religious serious human director light I movement. State window total market prove. Billion I country fear."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
